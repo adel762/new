@@ -55,7 +55,7 @@ export default function StartScreen({ onEnter }: Props) {
         {/* panel */}
         <div className="flex-1 p-7 md:p-9">
           <p className="text-xs font-semibold uppercase tracking-[0.3em] text-[#c98a6a]">Welcome to Our Museum</p>
-          <h1 className="mt-1 text-3xl font-bold text-[#4a3226]" style={{ lineHeight: 1.15 }}>Youssef &amp; Wesal</h1>
+          <h1 className="mt-1 text-3xl font-bold text-[#4a3226]" style={{ lineHeight: 1.15 }}>Mohamed &amp; Noor</h1>
           <p className="mt-2 text-sm text-[#7a5a48]">Who's visiting today? Pick your character and step inside.</p>
 
           <div className="mt-6 grid grid-cols-1 gap-3 sm:grid-cols-2">
