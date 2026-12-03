@@ -13,19 +13,19 @@ export const CHARACTERS: Record<CharacterId, CharacterDef> = {
     id: 'Mohamed',
     name: 'Mohamed',
     arabic: 'محمد',
-    model: '/models/youssef.glb',
+    model: '/models/Mohamed.glb',
     blurb: 'A cozy gentleman ready to wander the gallery with you.',
   },
   wesal: {
     id: 'Noor',
     name: 'Noor',
     arabic: 'نور',
-    model: '/models/wesal.glb',
+    model: '/models/Noor.glb',
     blurb: 'An elegant lady to stroll the museum halls beside.',
   },
 };
 
-export const CHARACTER_LIST: CharacterDef[] = [CHARACTERS.youssef, CHARACTERS.wesal];
+export const CHARACTER_LIST: CharacterDef[] = [CHARACTERS.Mohamed, CHARACTERS.Noor];
 
 export function sanitizeCharacter(v: unknown): CharacterId {
   return v === 'youssef' ? 'youssef' : 'wesal';
