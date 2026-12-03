@@ -9,24 +9,24 @@ export interface CharacterDef {
 }
 
 export const CHARACTERS: Record<CharacterId, CharacterDef> = {
-  youssef: {
-    id: 'Mohamed',
+  mohamed: {
+    id: 'nohamed',
     name: 'Mohamed',
     arabic: 'محمد',
-    model: '/models/Mohamed.glb',
+    model: '/models/mohamed.glb',
     blurb: 'A cozy gentleman ready to wander the gallery with you.',
   },
-  wesal: {
-    id: 'Noor',
+  noor: {
+    id: 'noor',
     name: 'Noor',
     arabic: 'نور',
-    model: '/models/Noor.glb',
+    model: '/models/noor.glb',
     blurb: 'An elegant lady to stroll the museum halls beside.',
   },
 };
 
-export const CHARACTER_LIST: CharacterDef[] = [CHARACTERS.Mohamed, CHARACTERS.Noor];
+export const CHARACTER_LIST: CharacterDef[] = [CHARACTERS.mohamed, CHARACTERS.noor];
 
 export function sanitizeCharacter(v: unknown): CharacterId {
-  return v === 'Mohamed' ? 'Mohamed' : 'Noor';
+  return v === 'mohamed' ? 'mohamed' : 'noor';
 }
