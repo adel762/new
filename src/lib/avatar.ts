@@ -1,4 +1,4 @@
-export type CharacterId = 'youssef' | 'wesal';
+export type CharacterId = 'Mohamed' | 'Noor';
 
 export interface CharacterDef {
   id: CharacterId;
@@ -10,16 +10,16 @@ export interface CharacterDef {
 
 export const CHARACTERS: Record<CharacterId, CharacterDef> = {
   youssef: {
-    id: 'youssef',
-    name: 'Youssef',
-    arabic: 'يوسف',
+    id: 'Mohamed',
+    name: 'Mohamed',
+    arabic: 'محمد',
     model: '/models/youssef.glb',
     blurb: 'A cozy gentleman ready to wander the gallery with you.',
   },
   wesal: {
-    id: 'wesal',
-    name: 'Wesal',
-    arabic: 'وصال',
+    id: 'Noor',
+    name: 'Noor',
+    arabic: 'نور',
     model: '/models/wesal.glb',
     blurb: 'An elegant lady to stroll the museum halls beside.',
   },
