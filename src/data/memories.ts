@@ -14,14 +14,14 @@ export const MEMORY_SLOTS = 14;
 
 // Original gallery content, used to seed Firebase the first time.
 export const seedMemories: Memory[] = [
-  { id: 1, title: 'بداية حكايتنا', date: '2026', message: 'اكتب هنا الكلام اللي عايزه يظهر لما تضغط على الصورة الأولى.', imageUrl: '/photos/1.jpeg' },
-  { id: 2, title: 'أحلى ذكرى', date: '2026', message: 'اكتب هنا الكلام بتاع الصورة التانية.', imageUrl: '/photos/2.jpg' },
-  { id: 3, title: 'Our Little Picnic', date: 'June 2023', message: 'Strawberries, a checkered blanket, and you laughing with your mouth full. Perfect.', imageUrl: '' },
-  { id: 4, title: 'Dancing in the Rain', date: 'Autumn 2023', message: 'No music, no plan, just rain and us. I would dance in every storm with you.', imageUrl: '' },
-  { id: 5, title: 'Morning Light', date: 'Winter 2024', message: 'The first morning we woke up and it already felt like home. It still does.', imageUrl: '' },
-  { id: 6, title: 'The Road Trip', date: 'Spring 2024', message: 'Two thousand miles, one playlist, and the best company I could ever ask for.', imageUrl: '' },
-  { id: 7, title: 'Anniversary Dinner', date: 'Summer 2024', message: 'Candles, candlelight, and the way you looked at me across the table. Unforgettable.', imageUrl: '' },
-  { id: 8, title: 'Today and Always', date: 'Every Day', message: 'Every moment with you becomes my favorite one. Here is to all the ones still coming.', imageUrl: '' },
+  { id: 1, title: '', date: '', message: '', imageUrl: '' },
+  { id: 2, title: '', date: '', message: '', imageUrl: '' },
+  { id: 3, title: '', date: '', message: '', imageUrl: '' },
+  { id: 4, title: '', date: '', message: '', imageUrl: '' },
+  { id: 5, title: '', date: '', message: '', imageUrl: '' },
+  { id: 6, title: '', date: '', message: '', imageUrl: '' },
+  { id: 7, title: '', date: '', message: '', imageUrl: '' },
+  { id: 8, title: '', date: '', message: '', imageUrl: '' },
   { id: 9, title: '', date: '', message: '', imageUrl: '' },
   { id: 10, title: '', date: '', message: '', imageUrl: '' },
   { id: 11, title: '', date: '', message: '', imageUrl: '' },
