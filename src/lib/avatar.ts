@@ -28,5 +28,5 @@ export const CHARACTERS: Record<CharacterId, CharacterDef> = {
 export const CHARACTER_LIST: CharacterDef[] = [CHARACTERS.Mohamed, CHARACTERS.Noor];
 
 export function sanitizeCharacter(v: unknown): CharacterId {
-  return v === 'youssef' ? 'youssef' : 'wesal';
+  return v === 'Mohamed' ? 'Mohamed' : 'Noor';
 }
